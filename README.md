@@ -4,7 +4,7 @@
 
 在一个主控会话里提需求、确认方案和验收结果。主控把工作分给 UI 设计、前端、后端、文档、测试和部署会话。开发期间想查进度，可以在主控直接问，侧边聊天答完后主控会提醒你查看。
 
-[下载安装包](https://github.com/cxk-lc/multi-session/releases/latest/download/multi-session.zip) · [版本记录](https://github.com/cxk-lc/multi-session/releases) · [Codex 技能文档](https://developers.openai.com/codex/skills/)
+[下载安装包](https://github.com/cxk-lc/multi-session/releases/latest/download/multi-session.zip) · [版本记录](https://github.com/cxk-lc/multi-session/releases) · [Codex 技能文档](https://developers.openai.com/codex/skills/) · [MIT 许可证](LICENSE)
 
 ## 安装
 
