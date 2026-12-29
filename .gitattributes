@@ -1,0 +1,3 @@
+* text=auto eol=lf
+multi-session/SKILL.md text eol=crlf
+multi-session/agents/openai.yaml text eol=crlf

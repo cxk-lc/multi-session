@@ -1,0 +1,7 @@
+interface:
+  display_name: "多会话协同"
+  short_description: "主控协调开发与回归，优先复用侧边聊天答疑，回答后提醒查看"
+  default_prompt: "使用 $multi-session 将本会话设为主控，持续授权本项目的会话创建、调度、替换及回归测试，提问优先复用侧边聊天，必要时新建，答完仅提醒查看，直至我要求停止。"
+
+policy:
+  allow_implicit_invocation: false

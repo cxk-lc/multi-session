@@ -1,0 +1,6 @@
+/.codex-coordination/
+/multi-session*.zip
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
